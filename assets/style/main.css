@@ -1,0 +1,92 @@
+nav{
+            background-color: brown;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px 5px;
+        }
+        nav ul{
+            display: flex;
+            list-style-type: none;
+
+        }
+        nav ul li{
+            margin: 0 20px;
+
+
+        }
+        nav ul a{
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            font-size: 20px;
+            }
+
+        nav ul li a:hover{
+            background-color: white;
+            color: blue;
+            padding: 10px 20px;
+            border-radius: 30px;
+        }
+        img{
+            border-radius: 30px;
+            padding: 50px;
+            display: block;
+        }
+<!--        HERO SECTION-->
+        .hero-image{
+            background-image: url("girl-2771936_1280.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 570px;
+            border-radius: 15px;
+            margin: 20px;
+        }
+        .hero-text{
+            text-align: center;
+            color: black;
+            font-size: 36px;
+            font-weight: bold;
+            transform: translateY(-50%);
+            text-decoration: underline;
+            position: relative;
+            top: 50%;
+
+        }
+        p{
+        color: blue;
+        font-weight: bold;
+        margin: 20px;
+        line-height: 1.6;
+        }
+        .content{
+        color: blue;
+        padding: 30px;
+        border-radius: 15px;
+        font-size: 70;
+
+        }
+        footer{
+        padding: 30px;
+        font-color: slate-gray;
+        background-color: brown;
+        border-radius: 40px;
+        text-align: center;
+        }
+        iframe{
+        width: 100%;
+        border-radius: 30px;
+        }
+        section{
+        background-color: slategray;
+        text-align: center;
+
+        }
+        .youtube{
+        display: flex;
+        gap: 10px;
+        }
+        .about-us h1,h2{
+        color: black;
+        background-color: light-red;
+        }
